@@ -1,0 +1,68 @@
+{
+  "n": 1935,
+  "r2": 0.8118842451520524,
+  "adj_r2": 0.8102160303203283,
+  "sigma_log": 0.21781086709373687,
+  "smear": 1.0229530183595568,
+  "size_elasticity": 0.9302000886379369,
+  "size_elasticity_se": 0.012760018170994678,
+  "premiums_pct": {
+    "new_build": 0.04796064868854044,
+    "floor_band_basement": -0.040474920924847835,
+    "floor_band_ground": -0.06521071001299983,
+    "floor_band_top": -0.048478620346602885,
+    "era_2007plus": 0.3114949255809978,
+    "era_pre1930": 0.12262076371514152,
+    "sector_W140": 0.07989045877345413,
+    "sector_W148": 0.24976202208107834,
+    "sector_W149": 0.007203415445531602,
+    "sector_W60": -0.01408916394303461,
+    "sector_W68": -0.0272177788367155,
+    "sector_W69": 0.06183271464887907,
+    "year_2023": 0.04053092680180059,
+    "year_2024": 0.027431593491286765,
+    "year_2025": 0.0017006289600496327,
+    "year_2026": -0.042437930357993925
+  },
+  "cv_mape_hedonic": 0.1779975740767694,
+  "cv_median_abs_err_hedonic": 0.12997357850559377,
+  "cv_mape_sector_psf": 0.1997020409781435,
+  "cv_new_build_2007plus": {
+    "n": 195,
+    "mean_error": 0.05347930256610369,
+    "mape": 0.22309518644146628
+  },
+  "diagnostics": {
+    "breusch_pagan_p": 2.3245256609218536e-12,
+    "jarque_bera_p": 6.366243723054852e-51,
+    "max_vif": 3.421548476995621
+  },
+  "gdv_gbp": 91629363.4929465,
+  "gdv_80pct_coefficient_range": [
+    88157427.85392632,
+    95115060.8535356
+  ],
+  "blended_psf": 1007.5361045582612,
+  "gdv_v1_flat_prices_gbp": 135368000.0,
+  "data_funnel": {
+    "sales": 3000,
+    "no_epc_in_postcode": 12,
+    "no_match": 594,
+    "ambiguous": 240,
+    "matched": 2154,
+    "bulk_sales": 15,
+    "psf_outliers": 44,
+    "size_outliers": 12,
+    "non_round_prices": 155,
+    "final": 1935
+  },
+  "assumptions": {
+    "sector": "W6 7",
+    "era": "2007plus",
+    "new_build": 1,
+    "year": 2026,
+    "level_adj": 0.0,
+    "anchor_psf": 1130.0,
+    "anchor_size_sqft": 562.0
+  }
+}

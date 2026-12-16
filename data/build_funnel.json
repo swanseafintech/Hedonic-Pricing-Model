@@ -1,0 +1,12 @@
+{
+  "sales": 3000,
+  "no_epc_in_postcode": 12,
+  "no_match": 594,
+  "ambiguous": 240,
+  "matched": 2154,
+  "bulk_sales": 15,
+  "psf_outliers": 44,
+  "size_outliers": 12,
+  "non_round_prices": 155,
+  "final": 1935
+}
